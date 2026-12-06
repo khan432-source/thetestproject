@@ -7,7 +7,7 @@
         "app_version": "23",
         "message": "You Have Multiple Server to select from, try every Server to Chose the Best server for your network, ",
         "message_url": "https:\/\/play.google.com\/store\/apps\/details?id=com.therazgames.ninjastream",
-        "share_message": "https:\/\/play.google.com\/store\/apps\/details?id=rtasports.live.hd.new",
+        "share_message": "https:\/\/play.google.com\/store\/apps\/details?id=com.therazgames.ninjastream",
         "bottom_visible": "no",
         "msg_visible": "yes",
         "score_visible": "yes",
